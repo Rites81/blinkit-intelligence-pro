@@ -1,20 +1,11 @@
-# Build outputs (the portable app goes in a GitHub Release, not the repo)
-dist/
-build/build/
-build/dist/
-*.zip
-
-# Python
 __pycache__/
 *.pyc
 .pytest_cache/
-venv/
 .venv/
-
-# Local app data and captures that may hold private browsing data
-*.har
+build/
+dist/
+*.spec
 *.db
-*.db-wal
-*.db-shm
+*.db-*
 *.log
-selftest.txt
+*.har
