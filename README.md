@@ -8,7 +8,7 @@ classification, price history, alerts, scheduling and formatted Excel/CSV report
 
 ---
 
-## ⚠ Read first: live-extraction status (verified 21 Dec 2026)
+## Read first: live-extraction status (verified 21 Dec 2026)
 
 | Item | Status |
 |---|---|
