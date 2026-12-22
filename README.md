@@ -2,6 +2,10 @@
 
 Windows app that collects product price, stock and delivery data from Blinkit for many keywords and PIN codes, keeps the history, and saves formatted Excel reports.
 
+> Independent tool, not affiliated with Blinkit. See [LICENSE-NOTICE.txt](LICENSE-NOTICE.txt).
+
+**Download:** get `BlinkitDataExtractor.exe` from the [latest release](https://github.com/Rites81/blinkit-intelligence-pro/releases/latest).
+
 ## Use
 1. Double-click `BlinkitDataExtractor.exe`. It needs Windows 10/11 with Microsoft Edge (built in) or Google Chrome, and nothing else. The first launch takes a few seconds.
 2. On **New Extraction**, enter keywords and PIN codes, or use **By city…**, **Import file…** or **Saved lists…**.

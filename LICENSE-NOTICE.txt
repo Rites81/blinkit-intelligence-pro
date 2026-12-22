@@ -1,0 +1,13 @@
+Blinkit Data Extractor is an independent tool. It is not affiliated with, endorsed by, or connected to Blinkit,
+Zomato or Eternal. "Blinkit" is a trademark of its owner and is used only to describe the website this tool reads.
+
+Third-party components in the Windows build:
+  PySide6 / Qt and shiboken6 (LGPL-3.0; source: https://code.qt.io)
+  Playwright for Python (Apache-2.0), including Node.js (MIT)
+  openpyxl (MIT), greenlet (MIT and PSF), NumPy (BSD-3-Clause), Python (PSF)
+  Packaged with PyInstaller (GPL-2.0 with an exception for packaged programs)
+
+PIN code data: India Post All India Pincode Directory, taken from the indiapins package (MIT,
+https://github.com/pawangeek/indiapins) and shortened for this app.
+
+Users are responsible for complying with Blinkit's Terms of Use when using automated extraction.
